@@ -1,5 +1,5 @@
 <h1 align="center">Anderson</h1>
-<h3 align="center">Senior Full-Stack Engineer · AI-in-the-loop products</h3>
+<h3 align="center">Full-Stack Engineer · AI-in-the-loop products</h3>
 
 <p align="center"><code>@EfranorQM</code></p>
 
@@ -45,7 +45,7 @@
 
 <br/>
 
-<h3 align="center">Anderson · Ingeniero Full-Stack Senior</h3>
+<h3 align="center">Anderson · Ingeniero Full-Stack</h3>
 
 Construyo y opero productos en producción con un **LLM dentro del bucle**, y dirijo herramientas de IA para programar más rápido sin resignar corrección, observabilidad ni seguridad.
 
